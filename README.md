@@ -18,9 +18,8 @@ A simple C++ console-based Dental Clinic Management System that helps manage app
 ## How to Run
 1. Download or clone the project from GitHub.
 2. Open the project in Visual Studio (or compile with `g++`).
-3. Build the project.
-4. Run the program.
-
+3. Run the program.
+   
 ## Requirements
 - Visual Studio
 - C++ compiler
@@ -28,4 +27,6 @@ A simple C++ console-based Dental Clinic Management System that helps manage app
 ## Project Files & Team
 - Files: C++ source code, report, and screenshots in the repository.
 - Course: CS212 - Data Structures
-- Team Members: `[Add team names and IDs here]`
+- Team Members: `[-Aynaa Alaa Mohamed Fathy 200083252,
+  -Reem Mohamed Youssef 200068995,
+  -lujainamradel200068544 ]`
